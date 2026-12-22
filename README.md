@@ -1,3 +1,5 @@
+> **In English:** coursework report on the AWS outage of 19-20 October 2025. It covers the timeline, the DNS race condition behind the DynamoDB endpoint failure, how it cascaded through EC2, Lambda and IAM, and what cloud architects and SOC analysts can learn from it. The report is in Spanish.
+
 # Informe Especial: Análisis Integral de la Caída de Amazon Web Services (AWS) del 19 de Octubre de 2025
 
 ---
